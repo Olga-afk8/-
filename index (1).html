@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="Интерактивная база знаний о сетевых протоколах и принципах работы интернета." name="description"/>
+  <title>
+   Сетевые протоколы — учебный проект РГУ им. А. Н. Косыгина
+  </title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=YFD_biiSQtFAkHnt1kQenZ9PYxDNQJfLqQ_xnK0PFKPq5V-QrTUxiqf_rGEnmaXmqOhyL1YquDpnSjJiVWbhcRoBtF2ENW2n30moAMdIpXUsltVFps88sKY2ON7Jfk4ewsASNrOKzlCmrHOlFQkuOZk8RcMkS9s__Ltl0_B476-rV5AyLvLp0DuAAtzjc7Yb_9NjrUC7EvPNrAW-GTM8wTb0haQUglyBapOe5QaTg6TsPcivTuskqHViv2xWfn_eQRQiRygbauuOOIXSeFaQlUjVnT20KFFQjguU5xrBt5N429xJz1SBtNBMExjnEVqMy72_NR9g-1paTlB8x8Bv79eFUbgMkm5pcAAX54nVR4nOzPZFYeQbKKvQxADca8SQQ4lsFCHbeYB0sVDjJSEdstmeoteo2R7A87z393ia-y8A371igHjlG77hbFXf6Xf9L5TQBA0FDlb_sWbEOMwi-03Jgg-6-RADJab1STFEWyXcJiLilB3pelENwh2YRpWyAvhscvMZkI1B-VaDor7Y4sWgWEzovO9I1uhtdc0pgMLcVcDr1NL7hn-SAOom1LWXAiFzUNAwbAfPR88j33rC_Q9GiukbzaZyvIhSsO1iz9J2ROSWp-wPOnKpiGFDk593teW4YtQEm7AQ6ym8FC-LEQak_2BbLDt-V-_LoiPeJKkKVC1ype_g83rGh7uYwMaY3dLLLyttOByz1_S4ogv3HpW8BsQ71PIVhIGOhP-fFuuI2-7x0ANGUfHSJ2ZlLZ6nEF8O42dSn_GHoQLjQrNn1FqtXUgbkDh73NrWtntm6v0BH3ROk4SdQKzSq7m8bDvTjHTqNy8MstfPKZjAe0onlmIQM3o2WRqAuhsORF8qnmQkAmvgDk_UO0mlwAPmj2Gb3AvjNGr4jcsv-i488joI6GH6AHMmfR8QVE7D9roOo7qyOa4gZF4ygM1qPedocsmDaY4bj66PGhHW9h8nxoHEJ0mJCEYGp8b1x5IzNZ3sm3mKkf6xlOzuIbC8V-evnI1jsnFraVZugmp_IRehS8CMtMT70enoHHmZQtS_q4IzTDy9gGYF5vBeErANzEjYqJgqiGboh2rnGVuT9mibd-6AKo7k8LVDCLIqengMmfTn4zVf6XSU-aUgSfA0QuBUI-Ma8AXpNAZ6CLB8VAl9AXCuWOehN6hMJaNhx06n6prI_cnosoP3i4hyHcrXzinuQeRpjqXE9x-OzeZreeItJIF_e7pQKxNeeSBS2f873KL5WoOqfUZUnmC56G3xMg1EUQNfS1Z3jSwMBHxCuXHpFsQ5WEMoFivTMAwhW_z5soiqNyG1WldUFtRw4pDR5-uGBOm7kj6ekqSKCIQTmn9gGgsnzM_8OFMZe8CLCTRd_1AFtBA90k0bXIvhyebSMWtcSA1jJjky9PxsoozxwlKivVujw9EBuTnZs3JBNkWUUjs_5_rhYTISmOwlUhYIXh59L09Or2lCvB-9aUlkSs9zTODVa2tjEy8x0uZ5vidnsNCgq290zG0nK2E2lM9Dpw8dBzXsVuMIKUvwTfY1WKDd0HsMngf0FmgtylzUaPu_OUhCEV9Orv7rdRRCWlpBikwWpYsZZ2PgSJc75RdYx6F5y0iHCN8pqKtfi9F2xYxUIsX4KLj1yEBxw4xXUZCojiKaZijLa2K8AR3KlZ66uzzc93xiRmp1o93L7TzQWqk3adQ7hbH1PyJa0gxQfTLQKJaUJqj9C2ZlZzmXMU_CHoXsBjsoYVW8TC9KlNyV89QyZmT63dvST0-wFRMojTmh63Q2q4gR79itlku4F5m2AvkeGNZZqSGha0_R5c7ML1p5m3SkMwYe7_xiw6ZAIENCwtN590fm" nonce="17172e89e390d6179d6ff87c482e8f35" charset="UTF-8"></script><style>
+   /* Общие цвета и размеры элементов сайта. Здесь удобно менять оформление. */
+:root{--blue:#0075bb;--blue-dark:#075b91;--pale:#eaf4fa;--bg:#f4f6f8;--panel:#fff;--line:#dce3e9;--text:#202a33;--muted:#667580;--accent:#0075bb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 Arial,Inter,sans-serif}
+a{color:var(--blue)}.layout{display:grid;grid-template-columns:235px 1fr;min-height:100vh}.side{border-right:1px solid var(--line);padding:25px 18px;background:#fff;position:sticky;top:0;height:100vh}.brand{font-weight:700;font-size:17px;line-height:1.3;color:var(--blue);margin:0 0 7px}.brand span{color:var(--blue)}.tag{color:var(--muted);font-size:12px;margin-bottom:28px}.navlabel{font-size:11px;color:#87939c;text-transform:uppercase;margin:20px 10px 8px}.nav button{display:block;width:100%;text-align:left;background:none;border:0;color:#43515b;padding:10px 12px;border-radius:5px;cursor:pointer;font:inherit}.nav button:hover,.nav button.active{background:var(--pale);color:var(--blue)}.nav button.active{border-left:3px solid var(--blue);font-weight:700}.sidefoot{position:absolute;bottom:20px;color:#87939c;font-size:11px}
+main{max-width:1180px;width:100%;padding:30px 5vw 65px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;color:var(--muted);font-size:12px;border-bottom:1px solid var(--line);padding-bottom:14px}.pill{border:1px solid var(--line);padding:5px 10px;border-radius:4px;background:#fff}.hero{padding:34px 38px;border:1px solid #d5e5ef;border-left:5px solid var(--blue);border-radius:5px;background:#fff;position:relative}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:700}.hero h1{font-size:clamp(30px,4vw,46px);line-height:1.15;max-width:700px;margin:12px 0;color:#1c2b36}.hero p{color:#5d6b75;max-width:680px;margin:0 0 20px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:1px solid var(--blue);background:#fff;color:var(--blue);padding:9px 14px;border-radius:4px;cursor:pointer;font-weight:600}.btn.primary{background:var(--blue);color:#fff}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 28px}.stat,.card,.contentbox{background:#fff;border:1px solid var(--line);border-radius:5px;padding:17px}.stat strong{font-size:24px;display:block;color:var(--blue)}.stat span{color:var(--muted);font-size:12px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:28px 0 13px}.sectionhead h2{margin:0;font-size:21px}.sectionhead p{margin:0;color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{cursor:pointer;transition:border-color .15s;min-height:130px}.card:hover{border-color:var(--blue)}.cardtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.symbol{font-size:11px;font-weight:700;color:var(--blue);background:var(--pale);padding:4px 8px;border-radius:3px}.category{font-size:10px;color:#596873;border:1px solid var(--line);padding:3px 7px;border-radius:3px}.card h3{margin:0 0 5px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:12px}.toolbar{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.search{flex:1;min-width:220px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px 12px;color:var(--text);font:inherit}.filter{background:#fff;color:#43515b;border:1px solid var(--line);border-radius:4px;padding:9px}.layers{display:grid;gap:7px}.layer{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:13px;padding:11px 14px;border:1px solid var(--line);border-radius:4px;background:#fff}.layer b{color:var(--blue);font-size:17px}.layer small{color:var(--muted)}.layer span{font-size:13px}.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:16px}.node{padding:10px 13px;border:1px solid #c9dce8;border-radius:4px;background:var(--pale);text-align:center;min-width:100px}.arrow{color:var(--blue);font-weight:700}.note{border-left:3px solid var(--blue);padding:10px 14px;background:#f0f7fb;color:#435b6b;border-radius:0 4px 4px 0;margin-top:14px;font-size:13px}.hidden{display:none!important}.page{display:none}.page.active{display:block}.detailhead{display:flex;align-items:center;gap:14px}.detailhead .symbol{font-size:14px;padding:7px 11px}.detailhead h1{margin:0;font-size:30px}.detailmeta{color:var(--muted);margin:8px 0 18px}.detailcols{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}.contentbox h3{margin:0 0 7px}.contentbox p,.contentbox li{color:#53616b}.contentbox ul{padding-left:20px}.back{margin-bottom:18px}.footer{border-top:1px solid var(--line);margin-top:42px;padding-top:16px;color:#77848d;font-size:12px}.author{margin-top:18px;padding:15px 18px;background:#f0f7fb;border:1px solid #d5e5ef;border-radius:4px;max-width:470px}.author strong{display:block;color:#1d3443;margin-bottom:3px}.author span{color:#536875;font-size:13px}
+/* На небольших экранах меню и карточки перестраиваются в одну колонку. */
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{height:auto;position:relative;border-right:0;border-bottom:1px solid var(--line);padding:14px 16px}.sidefoot{display:none}.tag{margin-bottom:10px}.nav{display:flex;overflow:auto;gap:4px}.navlabel{display:none}.nav button{white-space:nowrap;width:auto}.grid{grid-template-columns:repeat(2,1fr)}main{padding:22px 16px 50px}.detailcols{grid-template-columns:1fr}}
+@media(max-width:520px){.grid,.stats{grid-template-columns:1fr}.hero{padding:25px 20px}.top{align-items:flex-start;gap:10px}.layer{grid-template-columns:32px 1fr}.layer small{display:none}}
+
+/* Стили для схемы связей между сетевыми протоколами. */
+.graphwrap{overflow:auto}.graphwrap svg{display:block;width:100%;min-width:680px;height:auto}.graphlegend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:12px}.graphlegend span:nth-child(1){color:#54758b}.graphlegend span:nth-child(2){color:#0075bb}.graphlegend span:nth-child(3){color:#8a6b35}.graphlegend span:nth-child(4){color:#557c5c}.graph-edge{stroke:#aab7c0;stroke-width:1.5;opacity:.75}.graph-node{cursor:pointer}.graph-node rect{fill:#fff;stroke:#9eb0bc;stroke-width:1.4;rx:7}.graph-node text{font-size:12px;fill:#253541;text-anchor:middle;pointer-events:none}.graph-node.selected rect{stroke:var(--blue);stroke-width:3;fill:#eaf4fa}.graph-node.dim{opacity:.22}.graph-node:hover rect{stroke:var(--blue)}.osi-interactive{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.osi-detail{min-height:150px}.layer{cursor:pointer}.layer.selected{border-color:var(--blue);background:var(--pale)}.scenario-step{padding:12px 14px;border-bottom:1px solid var(--line)}.scenario-step:last-child{border:0}.scenario-step b{color:var(--blue)}.detailcols .contentbox{line-height:1.65}.detailfacts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.detailfact{padding:10px;background:#f4f7f9;border:1px solid var(--line);border-radius:4px;font-size:12px}.detailfact b{display:block;color:var(--blue);font-size:13px}@media(max-width:600px){.osi-interactive{grid-template-columns:1fr}.detailfacts{grid-template-columns:1fr}}
+
+/* Оформление практических заданий и результатов теста. */
+.intro{max-width:760px;color:var(--muted)}.lab-question{padding:15px 0;border-bottom:1px solid var(--line)}.lab-question:last-child{border:0}.lab-question label{display:block;padding:6px 0;cursor:pointer}.lab-feedback{margin-top:12px;padding:12px;background:var(--pale);border-left:3px solid var(--blue)}.quiz-item{padding:15px 0;border-bottom:1px solid var(--line)}.quiz-item h3{font-size:15px;margin:0 0 8px}.quiz-item label{display:block;padding:5px 0;cursor:pointer}.muted{color:var(--muted);font-size:13px}.result-good{color:#287246}.result-bad{color:#a33b3b}
+
+
+/* Карта протоколов: три колонки не дают подписям и узлам накладываться друг на друга. */
+.graphwrap{overflow-x:auto;overflow-y:hidden;padding:4px 0 8px}
+.graphwrap svg{display:block;width:100%;min-width:860px;height:auto;max-height:none}
+.graphlegend{display:flex;gap:16px 22px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 14px}
+.legend-item{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-weight:600}.transport-label{color:#1676b8}.security-label{color:#b34e59}.naming-label{color:#8764ad}.routing-label{color:#43845b}
+.legend-dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:0 0 10px}
+.legend-dot.transport{background:#1676b8}.legend-dot.security{background:#b34e59}.legend-dot.naming{background:#8764ad}.legend-dot.routing{background:#43845b}
+.graph-column-title{font-size:15px;font-weight:700;fill:#253541;text-anchor:middle}
+.graph-column-subtitle{font-size:11px;fill:#697985;text-anchor:middle}
+.graph-edge{fill:none;stroke-width:2;opacity:.72}
+.graph-edge.transport{stroke:#1676b8}.graph-edge.security{stroke:#b34e59}.graph-edge.naming{stroke:#8764ad}.graph-edge.routing{stroke:#43845b}
+.graph-edge.dim{opacity:.08}
+.graph-node{cursor:pointer;transition:opacity .15s}
+.graph-node rect{stroke-width:1.5;rx:7}
+.graph-node.core rect{fill:#eef5f8;stroke:#6e8fa2}
+.graph-node.application rect{fill:#f4f7fb;stroke:#7c91ae}
+.graph-node.security rect{fill:#fff4f3;stroke:#b77a80}
+.graph-node text{font-size:12px;font-weight:600;fill:#253541;text-anchor:middle;pointer-events:none}
+.graph-node.selected rect{stroke:#0075bb;stroke-width:3;fill:#e2f2fc}
+.graph-node.dim{opacity:.25}
+.graph-node:hover rect{stroke:#0075bb;stroke-width:2.5}
+@media(max-width:600px){.graphwrap svg{min-width:860px}.graphlegend{gap:10px 14px}}
+
+  </style>
+ </head>
+ <body>
+  <!-- Общая структура: боковое меню и основная рабочая область. -->
+  <div class="layout">
+   <!-- Боковая панель с переходами между разделами. -->
+   <aside class="side">
+    <div class="brand">
+     УНИВЕРСИТЕТ КОСЫГИНА
+    </div>
+    <div class="tag">
+     РГУ им. А. Н. Косыгина
+     <br/>
+     Технологии · Дизайн · Искусство
+    </div>
+    <div class="navlabel">
+     Навигация
+    </div>
+    <nav class="nav">
+     <button class="active" data-page="home">
+      ⌂　Главная
+     </button>
+     <button data-page="protocols">
+      ▦　Каталог протоколов
+     </button>
+     <button data-page="models">
+      ▤　Модели OSI и TCP/IP
+     </button>
+     <button data-page="flows">
+      ⇄　Практические сценарии
+     </button>
+     <button data-page="relations">
+      ⌘　Карта протоколов
+     </button>
+     <button data-page="glossary">
+      Aa　Глоссарий
+     </button>
+     <button data-page="labs">
+      ▣　Лабораторные работы
+     </button>
+     <button data-page="quiz">
+      ✓　Проверка знаний
+     </button>
+     <button data-page="about">
+      i　О проекте
+     </button>
+    </nav>
+    <div class="sidefoot">
+     Учебный проект · ИТМ-123
+    </div>
+   </aside>
+   <!-- Здесь расположены все страницы учебного проекта. -->
+   <main>
+    <div class="top">
+     <span>
+      РОССИЙСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ ИМ. А. Н. КОСЫГИНА
+     </span>
+     <span class="pill">
+      Учебный проект
+     </span>
+    </div>
+    <!-- Раздел: Главная страница. -->
+    <section class="page active" id="home">
+     <div class="hero">
+      <div class="eyebrow">
+       Сетевые технологии
+      </div>
+      <h1>
+       Сетевые протоколы и принципы их работы
+      </h1>
+      <p>
+       Учебный информационный ресурс, посвящённый основным сетевым протоколам, моделям взаимодействия устройств и передаче данных в компьютерных сетях.
+      </p>
+      <div class="actions">
+       <button class="btn primary" onclick="showPage('protocols')">
+        Перейти к протоколам
+       </button>
+       <button class="btn" onclick="showPage('models')">
+        Модель OSI
+       </button>
+       <button class="btn" onclick="showPage('labs')">
+        Практика
+       </button>
+      </div>
+      <div class="author">
+       <strong>
+        Выполнила: Рыженкова Ольга Юрьевна
+       </strong>
+       <span>
+        Группа ИТМ-123
+       </span>
+      </div>
+     </div>
+     <div class="stats">
+      <div class="stat">
+       <strong>
+        4
+       </strong>
+       <span>
+        основных раздела знаний
+       </span>
+      </div>
+      <div class="stat">
+       <strong id="protocolCount">
+        39
+       </strong>
+       <span>
+        протоколов в учебном каталоге
+       </span>
+      </div>
+      <div class="stat">
+       <strong>
+        7
+       </strong>
+       <span>
+        уровней модели OSI
+       </span>
+      </div>
+     </div>
+     <div class="sectionhead">
+      <div>
+       <h2>
+        С чего начать
+       </h2>
+       <p>
+        Четыре направления, которые формируют картину сети
+       </p>
+      </div>
+     </div>
+     <div class="grid">
+      <div class="card" onclick="showPage('models')">
+       <div class="cardtop">
+        <span class="symbol">
+         01 / MODEL
+        </span>
+       </div>
+       <h3>
+        Сетевая архитектура
+       </h3>
+       <p>
+        Уровни OSI и TCP/IP: как разделяются сетевые задачи.
+       </p>
+      </div>
+      <div class="card" onclick="showPage('protocols')">
+       <div class="cardtop">
+        <span class="symbol">
+         02 / CORE
+        </span>
+       </div>
+       <h3>
+        Базовые протоколы
+       </h3>
+       <p>
+        Адресация, доставка пакетов, транспорт и маршрутизация.
+       </p>
+      </div>
+      <div class="card" onclick="showPage('protocols')">
+       <div class="cardtop">
+        <span class="symbol">
+         03 / APP
+        </span>
+       </div>
+       <h3>
+        Прикладной уровень
+       </h3>
+       <p>
+        Веб, электронная почта, передача файлов и удалённый доступ.
+       </p>
+      </div>
+      <div class="card" onclick="showPage('flows')">
+       <div class="cardtop">
+        <span class="symbol">
+         04 / FLOW
+        </span>
+       </div>
+       <h3>
+        Путь данных
+       </h3>
+       <p>
+        Что происходит, когда пользователь открывает веб-сайт.
+       </p>
+      </div>
+      <div class="card" onclick="showPage('protocols')">
+       <div class="cardtop">
+        <span class="symbol">
+         05 / SECURITY
+        </span>
+       </div>
+       <h3>
+        Безопасность
+       </h3>
+       <p>
+        Шифрование, аутентификация и защита сетевого обмена.
+       </p>
+      </div>
+      <div class="card" onclick="showPage('glossary')">
+       <div class="cardtop">
+        <span class="symbol">
+         06 / TERMS
+        </span>
+       </div>
+       <h3>
+        Терминология
+       </h3>
+       <p>
+        Ключевые понятия и определения простым языком.
+       </p>
+      </div>
+     </div>
+    </section>
+    <!-- Раздел: Каталог сетевых протоколов. -->
+    <section class="page" id="protocols">
+     <div class="eyebrow">
+      СПРАВОЧНИК
+     </div>
+     <h1 style="font-size:38px;margin:8px 0">
+      Каталог протоколов
+     </h1>
+     <p style="color:var(--muted);margin-top:0">
+      Выбери протокол, чтобы открыть его назначение, принцип работы и связи с другими технологиями.
+     </p>
+     <div class="toolbar">
+      <input class="search" id="search" placeholder="Поиск по названию или назначению…"/>
+      <select class="filter" id="filter">
+       <option value="all">
+        Все категории
+       </option>
+       <option value="Core">
+        Базовые
+       </option>
+       <option value="Application">
+        Прикладные
+       </option>
+       <option value="Security">
+        Безопасность
+       </option>
+      </select>
+     </div>
+     <div class="grid" id="protocolGrid">
+     </div>
+    </section>
+    <!-- Раздел: Подробная карточка выбранного протокола. -->
+    <section class="page" id="detail">
+     <button class="btn back" onclick="showPage('protocols')">
+      ← К каталогу
+     </button>
+     <div id="detailContent">
+     </div>
+    </section>
+    <!-- Раздел: Модели OSI и TCP/IP. -->
+    <section class="page" id="models">
+     <div class="eyebrow">
+      СЕТЕВАЯ АРХИТЕКТУРА
+     </div>
+     <h1 style="font-size:38px;margin:8px 0">
+      Модель OSI
+     </h1>
+     <p style="color:var(--muted)">
+      Эталонная семиуровневая модель описывает функции, необходимые для взаимодействия сетевых систем.
+     </p>
+     <div class="note osi-order-note">
+      Важно: уровни OSI имеют номера от 1 до 7. На схеме они расположены сверху вниз в обратном порядке: сверху прикладной уровень (7), снизу физический (1). Так удобнее показывать путь данных от приложения к среде передачи.
+     </div>
+     <div class="layers" id="osiLayers">
+     </div>
+     <div class="note">
+      Важно: OSI — концептуальная модель. Реальные протоколы не всегда укладываются в её уровни строго один к одному.
+     </div>
+     <div class="sectionhead">
+      <div>
+       <h2>
+        Модель TCP/IP
+       </h2>
+       <p>
+        Практическая модель интернет-стека
+       </p>
+      </div>
+     </div>
+     <div class="layers">
+      <div class="layer">
+       <b>
+        4
+       </b>
+       <div>
+        <span>
+         Прикладной уровень
+        </span>
+        <br/>
+        <small>
+         HTTP, DNS, SMTP, SSH
+        </small>
+       </div>
+       <small>
+        Application
+       </small>
+      </div>
+      <div class="layer">
+       <b>
+        3
+       </b>
+       <div>
+        <span>
+         Транспортный уровень
+        </span>
+        <br/>
+        <small>
+         TCP, UDP
+        </small>
+       </div>
+       <small>
+        Transport
+       </small>
+      </div>
+      <div class="layer">
+       <b>
+        2
+       </b>
+       <div>
+        <span>
+         Межсетевой уровень
+        </span>
+        <br/>
+        <small>
+         IP, ICMP
+        </small>
+       </div>
+       <small>
+        Internet
+       </small>
+      </div>
+      <div class="layer">
+       <b>
+        1
+       </b>
+       <div>
+        <span>
+         Уровень сетевого доступа
+        </span>
+        <br/>
+        <small>
+         Ethernet, Wi-Fi
+        </small>
+       </div>
+       <small>
+        Link
+       </small>
+      </div>
+     </div>
+    </section>
+    <!-- Раздел: Примеры сетевого обмена. -->
+    <section class="page" id="flows">
+     <div class="eyebrow">
+      ПРАКТИЧЕСКИЙ СЦЕНАРИЙ
+     </div>
+     <h1 style="font-size:38px;margin:8px 0">
+      Как открывается сайт
+     </h1>
+     <p style="color:var(--muted)">
+      Упрощённая последовательность действий при обращении браузера к веб-серверу.
+     </p>
+     <div class="contentbox">
+      <h3>
+       Последовательность обмена
+      </h3>
+      <div class="flow">
+       <div class="node">
+        Браузер
+       </div>
+       <div class="arrow">
+        →
+       </div>
+       <div class="node">
+        DNS
+       </div>
+       <div class="arrow">
+        →
+       </div>
+       <div class="node">
+        IP-адрес
+       </div>
+       <div class="arrow">
+        →
+       </div>
+       <div class="node">
+        TCP
+       </div>
+       <div class="arrow">
+        →
+       </div>
+       <div class="node">
+        TLS
+       </div>
+       <div class="arrow">
+        →
+       </div>
+       <div class="node">
+        HTTP
+       </div>
+      </div>
+      <ol style="color:#bac8de;margin-top:22px">
+       <li>
+        <b>
+         DNS:
+        </b>
+        браузер получает IP-адрес доменного имени (если ответ не найден в кэше).
+       </li>
+       <li>
+        <b>
+         IP:
+        </b>
+        пакеты адресуются и передаются через сети к узлу назначения.
+       </li>
+       <li>
+        <b>
+         TCP:
+        </b>
+        для HTTP/1.1 и HTTP/2 обычно устанавливается транспортное соединение.
+       </li>
+       <li>
+        <b>
+         TLS:
+        </b>
+        при HTTPS согласуются параметры защищённого канала и проверяется сертификат сервера.
+       </li>
+       <li>
+        <b>
+         HTTP:
+        </b>
+        браузер отправляет запрос и получает ответ с ресурсом страницы.
+       </li>
+      </ol>
+      <div class="note">
+       Современный HTTP/3 работает поверх QUIC, который использует UDP, поэтому схема TCP → TLS относится прежде всего к классическим вариантам HTTPS на TCP.
+      </div>
+     </div>
+     <div class="sectionhead">
+      <div>
+       <h2>
+        Установка TCP-соединения
+       </h2>
+       <p>
+        Трёхэтапное согласование (three-way handshake)
+       </p>
+      </div>
+     </div>
+     <div class="contentbox">
+      <div class="flow">
+       <div class="node">
+        Клиент
+       </div>
+       <div class="arrow">
+        SYN →
+       </div>
+       <div class="node">
+        Сервер
+       </div>
+      </div>
+      <div class="flow">
+       <div class="node">
+        Клиент
+       </div>
+       <div class="arrow">
+        ← SYN-ACK
+       </div>
+       <div class="node">
+        Сервер
+       </div>
+      </div>
+      <div class="flow">
+       <div class="node">
+        Клиент
+       </div>
+       <div class="arrow">
+        ACK →
+       </div>
+       <div class="node">
+        Сервер
+       </div>
+      </div>
+     </div>
+     <div class="sectionhead">
+      <div>
+       <h2>
+        Дополнительные практические сценарии
+       </h2>
+       <p>
+        Выберите ситуацию для просмотра последовательности сетевого обмена
+       </p>
+      </div>
+     </div>
+     <div class="toolbar">
+      <select class="filter" id="scenarioSelect">
+       <option value="mail">
+        Отправка электронной почты
+       </option>
+       <option value="dhcp">
+        Подключение устройства к сети
+       </option>
+       <option value="file">
+        Передача файла по SSH
+       </option>
+       <option value="video">
+        Видеозвонок в реальном времени
+       </option>
+      </select>
+     </div>
+     <div class="contentbox" id="scenarioContent">
+     </div>
+    </section>
+    <!-- Раздел: Схема взаимосвязей протоколов. -->
+    <section class="page" id="relations">
+     <div class="eyebrow">
+      СЕТЕВАЯ АРХИТЕКТУРА
+     </div>
+     <h1 style="font-size:38px;margin:8px 0">
+      Взаимосвязи протоколов
+     </h1>
+     <p style="color:var(--muted)">
+      Схема показывает типичные зависимости между протоколами. Выберите узел, чтобы открыть справочную карточку.
+     </p>
+     <div class="toolbar">
+      <input class="search" id="graphSearch" placeholder="Найти протокол…"/>
+      <select class="filter" id="graphCat">
+       <option value="all">
+        Все категории
+       </option>
+       <option value="Core">
+        Базовые
+       </option>
+       <option value="Application">
+        Прикладные
+       </option>
+       <option value="Security">
+        Безопасность
+       </option>
+      </select>
+     </div>
+     <div class="contentbox">
+      <div class="graphlegend" id="graphLegend" aria-label="Условные обозначения">
+       <span class="legend-item transport-label"><i class="legend-dot transport"></i>Транспорт</span>
+       <span class="legend-item security-label"><i class="legend-dot security"></i>Защита</span>
+       <span class="legend-item naming-label"><i class="legend-dot naming"></i>Разрешение имён</span>
+       <span class="legend-item routing-label"><i class="legend-dot routing"></i>Маршрутизация и доступ</span>
+      </div>
+      <div class="graphwrap">
+       <svg aria-label="Граф взаимосвязей сетевых протоколов" id="protocolGraph" role="img" viewBox="0 0 1000 940">
+       </svg>
+      </div>
+      <p class="note">
+       Схема учебная и отражает распространённые варианты взаимодействия. Реальная архитектура зависит от версии протокола, конфигурации и используемого стека.
+      </p>
+      <div class="note" id="graphInfo">
+       Выберите узел на схеме или найдите протокол в строке поиска.
+      </div>
+     </div>
+    </section>
+    <!-- Раздел: Практические лабораторные работы. -->
+    <section class="page" id="labs">
+     <div class="eyebrow">
+      Практическая часть
+     </div>
+     <h1>
+      Лабораторные работы
+     </h1>
+     <p class="intro">
+      Выберите задание, прочитайте условие и отметьте правильный ответ. После проверки появится короткое объяснение.
+     </p>
+     <div class="toolbar">
+      <select class="filter" id="labSelect">
+       <option value="web">
+        Работа 1. Открытие веб-сайта
+       </option>
+       <option value="address">
+        Работа 2. Получение IP-адреса
+       </option>
+       <option value="dns">
+        Работа 3. Поиск доменного имени
+       </option>
+       <option value="secure">
+        Работа 4. Защищённое соединение
+       </option>
+       <option value="file">
+        Работа 5. Передача файла
+       </option>
+      </select>
+     </div>
+     <div aria-live="polite" class="contentbox" id="labContent">
+     </div>
+    </section>
+    <!-- Раздел: Тест для проверки знаний. -->
+    <section class="page" id="quiz">
+     <div class="eyebrow">
+      Самостоятельная проверка
+     </div>
+     <h1>
+      Проверка знаний
+     </h1>
+     <p>
+      Ответьте на 20 вопросов. За каждый правильный ответ начисляется 1 балл. В конце вы увидите результат и пояснения к ошибкам.
+     </p>
+     <div class="stats">
+      <div class="stat">
+       <strong>
+        20
+       </strong>
+       <span>
+        вопросов
+       </span>
+      </div>
+      <div class="stat">
+       <strong>
+        20
+       </strong>
+       <span>
+        максимум баллов
+       </span>
+      </div>
+      <div class="stat">
+       <strong>
+        70%
+       </strong>
+       <span>
+        ориентир успешного прохождения
+       </span>
+      </div>
+     </div>
+     <form id="quizForm">
+     </form>
+     <div class="actions">
+      <button class="btn primary" id="checkQuiz" type="button">
+       Проверить ответы
+      </button>
+      <button class="btn" id="resetQuiz" type="button">
+       Начать заново
+      </button>
+     </div>
+     <div aria-live="polite" class="contentbox hidden" id="quizResult" style="margin-top:16px">
+     </div>
+    </section>
+    <!-- Раздел: Информация об учебном проекте. -->
+    <section class="page" id="about">
+     <div class="eyebrow">
+      Сведения об учебном проекте
+     </div>
+     <h1>
+      О проекте
+     </h1>
+     <div class="contentbox">
+      <h3>
+       Тема
+      </h3>
+      <p>
+       «Сетевые протоколы и принципы их работы».
+      </p>
+      <h3>
+       Цель
+      </h3>
+      <p>
+       Создать понятный учебный ресурс, который помогает изучить назначение сетевых протоколов, уровни модели OSI и основные этапы передачи данных в компьютерных сетях.
+      </p>
+      <h3>
+       Задачи
+      </h3>
+      <ol>
+       <li>
+        Рассмотреть уровневые модели OSI и TCP/IP.
+       </li>
+       <li>
+        Собрать справочные сведения об основных сетевых протоколах.
+       </li>
+       <li>
+        Показать связи между протоколами на наглядной схеме.
+       </li>
+       <li>
+        Разобрать типовые сценарии сетевого взаимодействия.
+       </li>
+       <li>
+        Закрепить материал с помощью практических заданий и теста.
+       </li>
+      </ol>
+      <h3>
+       Для кого предназначен ресурс
+      </h3>
+      <p>
+       Для студентов, изучающих основы компьютерных сетей и сетевых технологий. Материал изложен в учебных целях и не заменяет технические стандарты.
+      </p>
+     </div>
+     <div class="contentbox" style="margin-top:12px">
+      <h3>
+       Заключение
+      </h3>
+      <p>
+       В ходе работы систематизированы сведения о сетевых протоколах, рассмотрены уровневые модели и примеры взаимодействия сетевых устройств. Интерактивные схемы, практические сценарии и тест позволяют закрепить теоретические знания и проследить путь данных от приложения до сетевой среды.
+      </p>
+      <p>
+       <b>
+        Выполнила:
+       </b>
+       Рыженкова Ольга Юрьевна
+       <br/>
+       <b>
+        Группа:
+       </b>
+       ИТМ-123
+       <br/>
+       <b>
+        Год:
+       </b>
+       2026
+      </p>
+     </div>
+    </section>
+    <!-- Раздел: Словарь основных терминов. -->
+    <section class="page" id="glossary">
+     <div class="eyebrow">
+      ТЕРМИНОЛОГИЯ
+     </div>
+     <h1 style="font-size:38px;margin:8px 0">
+      Глоссарий
+     </h1>
+     <p style="color:var(--muted)">
+      Базовые понятия, которые встречаются при изучении сетевых технологий.
+     </p>
+     <div class="grid" id="terms">
+     </div>
+    </section>
+    <div class="footer">
+     РГУ им. А. Н. Косыгина · Учебный проект «Сетевые протоколы» · Выполнила Рыженкова Ольга Юрьевна, группа ИТМ-123.
+    </div>
+   </main>
+  </div>
+  <script>
+   // Данные для каталога. Каждая запись описывает один сетевой протокол.
+
+const protocols=[
+{id:'IP',name:'Internet Protocol',cat:'Core',desc:'Адресация узлов и доставка пакетов между сетями.',layer:'Сетевой (L3)',port:'Не использует TCP/UDP-порты',uses:'Маршрутизация пакетов',related:'TCP, UDP, ICMP'},
+{id:'IPv6',name:'Internet Protocol v6',cat:'Core',desc:'Версия IP с 128-битной адресацией и большим адресным пространством.',layer:'Сетевой (L3)',port:'Не использует TCP/UDP-порты',uses:'Современная IP-адресация',related:'IP, ICMPv6, DHCPv6'},
+{id:'TCP',name:'Transmission Control Protocol',cat:'Core',desc:'Надёжная передача упорядоченного потока байтов с контролем доставки.',layer:'Транспортный (L4)',port:'Порты TCP',uses:'Веб, почта, передача файлов',related:'IP, HTTP/1.1, HTTP/2, TLS'},
+{id:'UDP',name:'User Datagram Protocol',cat:'Core',desc:'Передача датаграмм без установления соединения и встроенной гарантии доставки.',layer:'Транспортный (L4)',port:'Порты UDP',uses:'DNS, голос, видео, QUIC',related:'IP, DNS, QUIC, RTP'},
+{id:'DNS',name:'Domain Name System',cat:'Core',desc:'Сопоставляет доменные имена с IP-адресами и хранит другие записи.',layer:'Прикладной (L7)',port:'53 TCP/UDP; также другие механизмы',uses:'Поиск адреса сервера по имени',related:'UDP, TCP, DNSSEC, DoT, DoH'},
+{id:'DHCP',name:'Dynamic Host Configuration Protocol',cat:'Core',desc:'Автоматически выдаёт узлам IP-адрес и сетевые параметры.',layer:'Прикладной (L7)',port:'67/68 UDP (IPv4)',uses:'Настройка устройств в сети',related:'IP, UDP, DNS'},
+{id:'ICMP',name:'Internet Control Message Protocol',cat:'Core',desc:'Передаёт диагностические сообщения и сведения об ошибках IP-доставки.',layer:'Сетевой (L3)',port:'Не использует TCP/UDP-порты',uses:'Диагностика сети, ping',related:'IP, IPv6'},
+{id:'BGP',name:'Border Gateway Protocol',cat:'Core',desc:'Обменивается маршрутной информацией между автономными системами.',layer:'Прикладной / маршрутизация',port:'179 TCP',uses:'Междоменная маршрутизация интернета',related:'IP, TCP'},
+{id:'HTTP',name:'Hypertext Transfer Protocol',cat:'Application',desc:'Протокол запросов и ответов для передачи веб-ресурсов.',layer:'Прикладной (L7)',port:'80 TCP; HTTP/3 — QUIC',uses:'Веб-страницы и API',related:'TCP, TLS, DNS, QUIC'},
+{id:'HTTPS',name:'HTTP Secure',cat:'Security',desc:'HTTP, защищённый с помощью TLS; обеспечивает конфиденциальность и целостность канала.',layer:'Прикладной + TLS',port:'Обычно 443',uses:'Защищённый веб-доступ',related:'HTTP, TLS, TCP, QUIC'},
+{id:'TLS',name:'Transport Layer Security',cat:'Security',desc:'Криптографический протокол защиты данных при передаче.',layer:'Между прикладным и транспортным',port:'Отдельного порта нет',uses:'Шифрование HTTPS и других сервисов',related:'HTTPS, TCP, SMTP'},
+{id:'SSH',name:'Secure Shell',cat:'Security',desc:'Защищённый удалённый доступ и выполнение команд на другом устройстве.',layer:'Прикладной (L7)',port:'22 TCP по умолчанию',uses:'Администрирование серверов',related:'TCP, SFTP'},
+{id:'DNSSEC',name:'DNS Security Extensions',cat:'Security',desc:'Добавляет криптографическую проверку подлинности DNS-данных.',layer:'Расширение DNS',port:'Использует DNS',uses:'Защита от подмены DNS-ответов',related:'DNS, RRSIG, DS'},
+{id:'VPN',name:'Virtual Private Network',cat:'Security',desc:'Создаёт защищённый туннель поверх другой сети.',layer:'Зависит от технологии',port:'Зависит от протокола',uses:'Защищённый удалённый доступ',related:'IPsec, TLS, WireGuard'},
+{id:'SMTP',name:'Simple Mail Transfer Protocol',cat:'Application',desc:'Передача электронной почты между клиентами и почтовыми серверами.',layer:'Прикладной (L7)',port:'25, 465, 587 TCP',uses:'Отправка электронной почты',related:'DNS MX, TLS, IMAP'},
+{id:'IMAP',name:'Internet Message Access Protocol',cat:'Application',desc:'Доступ к письмам, хранящимся на почтовом сервере, и синхронизация папок.',layer:'Прикладной (L7)',port:'143 / 993 TCP',uses:'Получение и синхронизация почты',related:'SMTP, TLS'},
+{id:'POP3',name:'Post Office Protocol v3',cat:'Application',desc:'Получение сообщений электронной почты с сервера.',layer:'Прикладной (L7)',port:'110 / 995 TCP',uses:'Загрузка почты',related:'SMTP, TLS'},
+{id:'FTP',name:'File Transfer Protocol',cat:'Application',desc:'Классический протокол передачи файлов между клиентом и сервером.',layer:'Прикладной (L7)',port:'21 TCP (управление); канал данных отдельно',uses:'Передача файлов',related:'TCP, FTPS, SFTP'},
+{id:'SFTP',name:'SSH File Transfer Protocol',cat:'Application',desc:'Передача и управление файлами через защищённое SSH-соединение.',layer:'Прикладной (L7)',port:'Обычно 22 TCP',uses:'Защищённая передача файлов',related:'SSH, TCP'},
+{id:'WebSocket',name:'WebSocket',cat:'Application',desc:'Двунаправленный постоянный канал связи между клиентом и сервером.',layer:'Прикладной (L7)',port:'Обычно 80/443 через HTTP(S)',uses:'Чаты, live-обновления',related:'HTTP, TLS, TCP'},
+{id:'RTP',name:'Real-time Transport Protocol',cat:'Application',desc:'Доставка аудио и видео в реальном времени; обычно работает совместно с RTCP.',layer:'Прикладной / медиатранспорт',port:'Динамические UDP-порты',uses:'VoIP и потоковое мультимедиа',related:'UDP, RTCP, SIP'},
+{id:'NTP',name:'Network Time Protocol',cat:'Core',desc:'Синхронизирует часы устройств по сети.',layer:'Прикладной (L7)',port:'123 UDP',uses:'Системное время и журналы',related:'UDP, IP'},
+{id:'LDAP',name:'Lightweight Directory Access Protocol',cat:'Application',desc:'Доступ к службам каталогов и поиск учётных записей и ресурсов.',layer:'Прикладной (L7)',port:'389; LDAPS 636 TCP',uses:'Каталоги пользователей и устройств',related:'TLS, Kerberos'},
+{id:'SMB',name:'Server Message Block',cat:'Application',desc:'Общий доступ к файлам, принтерам и другим сетевым ресурсам.',layer:'Прикладной (L7)',port:'445 TCP',uses:'Сетевые папки Windows',related:'TCP, Kerberos'}
+,{id:'WebRTC',name:'Web Real-Time Communication',cat:'Application',desc:'Набор технологий для аудио-, видео- и передачи данных в реальном времени в браузере.',layer:'Прикладной (L7)',port:'Динамические UDP-порты',uses:'Видеозвонки и браузерные конференции',related:'ICE, STUN, TURN, DTLS, SRTP, UDP'},
+{id:'SIP',name:'Session Initiation Protocol',cat:'Application',desc:'Устанавливает, изменяет и завершает мультимедийные сеансы связи.',layer:'Прикладной (L7)',port:'5060 UDP/TCP; 5061 TLS',uses:'IP-телефония и видеосвязь',related:'RTP, UDP, TLS'},
+{id:'RTSP',name:'Real Time Streaming Protocol',cat:'Application',desc:'Управляет сеансами потокового воспроизведения аудио и видео.',layer:'Прикладной (L7)',port:'554 TCP/UDP',uses:'Системы видеонаблюдения и медиасерверы',related:'RTP, TCP, UDP'},
+{id:'QUIC',name:'QUIC',cat:'Core',desc:'Транспортный протокол поверх UDP со встроенной защитой TLS 1.3 и поддержкой потоков.',layer:'Транспортный (L4)',port:'UDP; часто 443',uses:'HTTP/3 и современные веб-сервисы',related:'UDP, TLS, HTTP/3'},
+{id:'HTTP/3',name:'HTTP/3',cat:'Application',desc:'Версия HTTP, использующая QUIC вместо TCP для транспортировки.',layer:'Прикладной (L7)',port:'Обычно UDP 443',uses:'Современные веб-сайты и API',related:'QUIC, UDP, TLS, DNS'},
+{id:'DoH',name:'DNS over HTTPS',cat:'Security',desc:'Передаёт DNS-запросы внутри HTTPS-соединения.',layer:'Прикладной (L7)',port:'Обычно TCP 443',uses:'Защищённое разрешение доменных имён',related:'DNS, HTTPS, TLS'},
+{id:'Ethernet',name:'Ethernet',cat:'Core',desc:'Определяет передачу кадров в проводных локальных сетях.',layer:'Канальный (L2)',port:'Не использует TCP/UDP-порты',uses:'Проводные LAN',related:'IP, ARP, коммутаторы'},
+{id:'Wi-Fi',name:'IEEE 802.11 (Wi-Fi)',cat:'Core',desc:'Семейство стандартов беспроводных локальных сетей.',layer:'Физический и канальный (L1–L2)',port:'Не использует TCP/UDP-порты',uses:'Беспроводное подключение устройств',related:'IP, WPA2, WPA3'},
+{id:'WPA2',name:'Wi-Fi Protected Access 2',cat:'Security',desc:'Механизм защиты беспроводных сетей с использованием AES-CCMP.',layer:'Канальный (L2)',port:'Не использует TCP/UDP-порты',uses:'Защита Wi-Fi сетей',related:'Wi-Fi, WPA3, 802.1X'},
+{id:'WPA3',name:'Wi-Fi Protected Access 3',cat:'Security',desc:'Современное поколение защиты Wi-Fi с улучшенной аутентификацией и криптографией.',layer:'Канальный (L2)',port:'Не использует TCP/UDP-порты',uses:'Защита современных Wi-Fi сетей',related:'Wi-Fi, WPA2, SAE'},
+{id:'RADIUS',name:'Remote Authentication Dial-In User Service',cat:'Security',desc:'Централизует аутентификацию, авторизацию и учёт сетевых подключений.',layer:'Прикладной (L7)',port:'1812/1813 UDP',uses:'Корпоративный Wi-Fi и удалённый доступ',related:'802.1X, Wi-Fi, UDP'},
+{id:'IPsec',name:'Internet Protocol Security',cat:'Security',desc:'Защищает IP-трафик с помощью аутентификации и шифрования на сетевом уровне.',layer:'Сетевой (L3)',port:'ESP/AH; IKE UDP 500/4500',uses:'VPN между сетями и узлами',related:'IP, IKE, UDP'},
+{id:'WireGuard',name:'WireGuard',cat:'Security',desc:'Компактный VPN-протокол, использующий современные криптографические алгоритмы.',layer:'Сетевой туннель',port:'UDP; настраиваемый',uses:'VPN и защищённые туннели',related:'UDP, IP, криптография'},
+{id:'Proxy',name:'HTTP Proxy',cat:'Application',desc:'Промежуточный сервер принимает запросы клиента и обращается к ресурсам от его имени.',layer:'Прикладной (L7)',port:'Зависит от настройки',uses:'Фильтрация, кэширование и контроль веб-доступа',related:'HTTP, HTTPS, TCP'},
+{id:'Modbus',name:'Modbus TCP',cat:'Application',desc:'Промышленный протокол обмена данными между контроллерами и устройствами автоматизации.',layer:'Прикладной (L7)',port:'502 TCP',uses:'Промышленная автоматизация и SCADA',related:'TCP, Ethernet, IP'}
+
+];
+const layers=[['7','Прикладной','Сетевые службы для приложений','HTTP, DNS, SMTP'],['6','Представления','Форматирование, кодирование и шифрование данных','TLS часто рассматривают здесь условно'],['5','Сеансовый','Управление диалогами и сеансами','Функции сеанса приложений'],['4','Транспортный','Передача данных между процессами','TCP, UDP'],['3','Сетевой','Логическая адресация и маршрутизация','IP, ICMP'],['2','Канальный','Передача кадров в пределах канала','Ethernet, Wi-Fi (MAC)'],['1','Физический','Передача битов как сигналов','Кабель, радио, оптоволокно']];
+const terms=[['Пакет','Блок данных сетевого уровня, содержащий полезную нагрузку и служебную информацию.'],['Маршрутизатор','Устройство, пересылающее IP-пакеты между сетями.'],['IP-адрес','Логический адрес сетевого интерфейса в IP-сети.'],['Порт','Числовой идентификатор конечной точки транспортного уровня.'],['DNS','Распределённая система имён, помогающая находить сетевые ресурсы.'],['Шлюз по умолчанию','Маршрутизатор, которому узел отправляет трафик вне локальной сети.'],['Пропускная способность','Максимальный объём данных, который канал может передать за единицу времени.'],['Задержка','Время, необходимое данным для прохождения от источника до получателя.'],['Шифрование','Преобразование данных в форму, доступную только обладателю ключа.']];
+// Переключает разделы сайта без перезагрузки страницы.
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo(0,0)}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+// Создаёт карточки протоколов с учётом строки поиска и выбранной категории.
+function renderProtocols(){let q=document.getElementById('search').value.toLowerCase(),f=document.getElementById('filter').value;let items=protocols.filter(p=>(f==='all'||p.cat===f)&&(p.id+' '+p.name+' '+p.desc).toLowerCase().includes(q));document.getElementById('protocolGrid').innerHTML=items.map(p=>`<article class="card" onclick="showDetail('${p.id}')"><div class="cardtop"><span class="symbol">${p.id}</span><span class="category">${p.cat==='Core'?'Базовый':p.cat==='Application'?'Прикладной':'Безопасность'}</span></div><h3>${p.name}</h3><p>${p.desc}</p></article>`).join('')||'<p style="color:var(--muted)">Ничего не найдено.</p>'}
+function showDetail(id){let p=protocols.find(x=>x.id===id);if(!p)return;let principle={TCP:'Устанавливает соединение, нумерует передаваемые данные, подтверждает получение и повторно передаёт потерянные сегменты.',UDP:'Формирует датаграммы с портами отправителя и получателя. Не выполняет установление соединения и не гарантирует доставку.',DNS:'Клиент формирует запрос записи. Резолвер проверяет кэш и при необходимости получает ответ от авторитетной DNS-инфраструктуры.',HTTP:'Клиент отправляет запрос с методом, адресом и заголовками. Сервер возвращает статус, заголовки и тело ответа.',HTTPS:'HTTP работает через защищённый канал TLS. Проверяется сертификат сервера, согласуются криптографические параметры и затем передаются данные.',QUIC:'Использует UDP как основу, самостоятельно реализует надёжную доставку потоков и интегрирует защиту TLS 1.3.',DHCP:'Клиент обычно проходит обмен Discover, Offer, Request и Acknowledge, получая адрес и параметры сети.',RTP:'Медиаданные передаются с временными метками и номерами последовательности, позволяющими восстановить порядок и синхронизацию.'};let how=principle[p.id]||'Участники обмена формируют сообщения в соответствии со спецификацией протокола. Получатель анализирует заголовки, проверяет корректность данных и выполняет предусмотренное действие.';document.getElementById('detailContent').innerHTML=`<div class="eyebrow">СПРАВОЧНАЯ КАРТОЧКА · ${p.cat==='Core'?'БАЗОВЫЕ':p.cat==='Application'?'ПРИКЛАДНЫЕ':'ЗАЩИТА И БЕЗОПАСНОСТЬ'}</div><div class="detailhead"><span class="symbol">${p.id}</span><h1>${p.name}</h1></div><div class="detailmeta">${p.layer}</div><div class="detailfacts"><div class="detailfact"><b>Уровень модели</b>${p.layer}</div><div class="detailfact"><b>Порты / транспорт</b>${p.port}</div><div class="detailfact"><b>Категория</b>${p.cat==='Core'?'Базовый':p.cat==='Application'?'Прикладной':'Безопасность'}</div></div><div class="detailcols" style="margin-top:14px"><div class="contentbox"><h3>1. Назначение</h3><p>${p.desc}</p><h3>2. Принцип работы</h3><p>${how}</p><h3>3. Практическое применение</h3><p>${p.uses}</p></div><div class="contentbox"><h3>4. Связанные технологии</h3><p>${p.related}</p><h3>5. Важные особенности</h3><ul><li>Протокол задаёт правила и формат сетевого взаимодействия.</li><li>Фактические параметры зависят от реализации и конфигурации сети.</li><li>Для диагностики необходимо учитывать нижележащие уровни сетевого стека.</li></ul><button class="btn" onclick="showPage('relations');selectGraphNode('${p.id}')">Показать связи на схеме</button></div></div>`;showPage('detail')}
+document.getElementById('search').addEventListener('input',renderProtocols);document.getElementById('filter').addEventListener('change',renderProtocols);
+document.getElementById('osiLayers').innerHTML=layers.map(x=>`<button class="layer osi-layer" data-level="${x[0]}" style="width:100%;text-align:left;font:inherit"><b>${x[0]}</b><div><span>${x[1]}</span><br><small>${x[2]}</small></div><small>${x[3]}</small></button>`).join('')+'<div class="osi-interactive"><div class="contentbox"><h3>Интерактивная модель OSI</h3><p>Выберите уровень слева, чтобы увидеть его функции, типичные устройства и примеры протоколов.</p><div class="flow"><span class="node">Источник</span><span class="arrow">↓</span><span class="node">Уровни 7 → 1</span><span class="arrow">↓</span><span class="node">Среда передачи</span></div></div><div class="contentbox osi-detail" id="osiDetail"><h3>Уровень 7 — Прикладной</h3><p>Обеспечивает сетевые службы для пользовательских приложений.</p><p><b>Примеры:</b> HTTP, DNS, SMTP.</p></div></div>';document.querySelectorAll('.osi-layer').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.osi-layer').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');let x=layers.find(z=>z[0]===b.dataset.level);let devices={'7':'Шлюзы приложений, прокси-серверы','6':'Шлюзы преобразования форматов, криптографические функции','5':'Программные механизмы управления сеансами','4':'Межсетевые экраны, L4-балансировщики','3':'Маршрутизаторы, L3-коммутаторы','2':'Коммутаторы, точки доступа','1':'Кабели, радиоканалы, повторители'};document.getElementById('osiDetail').innerHTML=`<h3>Уровень ${x[0]} — ${x[1]}</h3><p>${x[2]}.</p><p><b>Примеры:</b> ${x[3]}.</p><p><b>Устройства / механизмы:</b> ${devices[x[0]]}.</p>`}));document.querySelector('.osi-layer[data-level="7"]').classList.add('selected');
+document.getElementById('terms').innerHTML=terms.map(t=>`<div class="card" style="cursor:default"><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
+document.getElementById('protocolCount').textContent=protocols.length;renderProtocols();
+const scenarios={mail:{title:'Отправка электронной почты',steps:[['Почтовый клиент','Пользователь создаёт письмо и нажимает «Отправить».'],['SMTP','Клиент передаёт сообщение исходящему почтовому серверу.'],['DNS (MX)','Сервер отправителя находит почтовый сервер домена получателя.'],['SMTP + TLS','Почтовые серверы передают сообщение по защищённому соединению.'],['IMAP / POP3','Получатель получает письмо через свой почтовый клиент.']]},dhcp:{title:'Подключение устройства к сети',steps:[['DHCP Discover','Устройство ищет DHCP-сервер широковещательным запросом.'],['DHCP Offer','Сервер предлагает свободный IP-адрес и параметры сети.'],['DHCP Request','Клиент запрашивает предложенную конфигурацию.'],['DHCP ACK','Сервер подтверждает аренду адреса.'],['ARP / IPv6 ND и DNS','Устройство начинает обмен в локальной сети и разрешает доменные имена.']]},file:{title:'Передача файла по SSH',steps:[['TCP','Клиент устанавливает TCP-соединение с сервером.'],['SSH handshake','Стороны согласуют алгоритмы и проверяют ключ сервера.'],['Аутентификация','Клиент подтверждает право доступа ключом или другим методом.'],['SFTP','Файл передаётся внутри защищённого SSH-канала.'],['Закрытие сеанса','Передача завершается, стороны закрывают соединение.']]},video:{title:'Видеозвонок в реальном времени',steps:[['Сигнализация','SIP или механизмы приложения согласуют параметры сеанса.'],['ICE / STUN / TURN','Участники определяют доступный сетевой маршрут, при необходимости используя ретранслятор.'],['DTLS / SRTP','Согласуются ключи и защищается медиатрафик.'],['RTP / UDP','Аудио и видео передаются с низкой задержкой.'],['RTCP','Собирается статистика качества и синхронизации медиапотока.']]}};
+function renderScenario(){let k=document.getElementById('scenarioSelect').value,d=scenarios[k];document.getElementById('scenarioContent').innerHTML=`<h3>${d.title}</h3>${d.steps.map((x,i)=>`<div class="scenario-step"><b>Этап ${i+1}. ${x[0]}</b><div>${x[1]}</div></div>`).join('')}`};document.getElementById('scenarioSelect').addEventListener('change',renderScenario);renderScenario();
+// Связи между протоколами. Цвет линии показывает тип связи.
+const graphEdges=[
+ ['HTTP','TCP','transport'],['HTTPS','TLS','security'],['TLS','TCP','transport'],
+ ['HTTP/3','QUIC','transport'],['QUIC','UDP','transport'],['DNS','UDP','transport'],['DNS','TCP','transport'],
+ ['DoH','HTTPS','security'],['DNSSEC','DNS','security'],['DHCP','UDP','transport'],['BGP','TCP','routing'],
+ ['ICMP','IP','routing'],['IPv6','IP','routing'],['RTP','UDP','transport'],['SIP','RTP','transport'],
+ ['RTSP','RTP','transport'],['WebRTC','UDP','transport'],['WebRTC','RTP','transport'],['SSH','TCP','security'],
+ ['SFTP','SSH','security'],['SMTP','TCP','transport'],['IMAP','TCP','transport'],['POP3','TCP','transport'],
+ ['FTP','TCP','transport'],['SMB','TCP','transport'],['Ethernet','IP','routing'],['Wi-Fi','IP','routing'],
+ ['WPA2','Wi-Fi','security'],['WPA3','Wi-Fi','security'],['RADIUS','UDP','security'],['IPsec','IP','security'],
+ ['WireGuard','UDP','security'],['Proxy','HTTP','transport'],['Modbus','TCP','transport'],['VPN','IP','security'],
+ ['LDAP','TCP','transport'],['NTP','UDP','transport'],['WebSocket','TCP','transport']
+];
+
+// Раскладываем все протоколы по трём колонкам: базовые, прикладные и защитные.
+// Каждый следующий узел получает отдельную строку, поэтому карточки не пересекаются.
+function makeGraphPositions(){
+ const groups=[
+  {cat:'Application',x:170,title:'Прикладные протоколы',sub:'Сервисы и приложения'},
+  {cat:'Security',x:500,title:'Защита',sub:'Шифрование и контроль доступа'},
+  {cat:'Core',x:830,title:'Базовые протоколы',sub:'Адресация и передача'}
+ ];
+ const positions={};
+ groups.forEach(group=>{
+  const list=protocols.filter(p=>p.cat===group.cat);
+  list.forEach((p,index)=>{positions[p.id]={x:group.x,y:100+index*49};});
+ });
+ return {positions,groups};
+}
+const graphLayout=makeGraphPositions();
+const graphPositions=graphLayout.positions;
+
+// Рисуем линии сначала, а поверх них — узлы с названиями протоколов.
+function drawGraph(){
+ const svg=document.getElementById('protocolGraph');
+ const query=(document.getElementById('graphSearch').value||'').trim().toLowerCase();
+ const category=document.getElementById('graphCat').value;
+ const visible=new Set(protocols.filter(p=>(category==='all'||p.cat===category)&&
+  (p.id+' '+p.name+' '+p.desc).toLowerCase().includes(query)).map(p=>p.id));
+ let out='';
+ graphLayout.groups.forEach(group=>{
+  out+=`<text class="graph-column-title" x="${group.x}" y="28">${group.title}</text>`;
+  out+=`<text class="graph-column-subtitle" x="${group.x}" y="48">${group.sub}</text>`;
+ });
+ graphEdges.forEach(edge=>{
+  const [from,to,type]=edge, a=graphPositions[from], b=graphPositions[to];
+  if(!a||!b)return;
+  const middle=(a.x+b.x)/2;
+  const dim=!visible.has(from)||!visible.has(to);
+  out+=`<path class="graph-edge ${type}${dim?' dim':''}" d="M ${a.x} ${a.y} C ${middle} ${a.y}, ${middle} ${b.y}, ${b.x} ${b.y}"><title>${from} — ${to}</title></path>`;
+ });
+ protocols.forEach(protocol=>{
+  const pos=graphPositions[protocol.id];
+  if(!pos)return;
+  const dim=!visible.has(protocol.id);
+  const catClass=protocol.cat.toLowerCase();
+  out+=`<g class="graph-node ${catClass}${dim?' dim':''}" data-id="${protocol.id}" transform="translate(${pos.x},${pos.y})" tabindex="0" role="button" aria-label="Открыть ${protocol.id}"><rect x="-62" y="-16" width="124" height="32"></rect><text y="4">${protocol.id}</text></g>`;
+ });
+ svg.innerHTML=out;
+ svg.querySelectorAll('.graph-node').forEach(node=>{
+  const openNode=()=>{selectGraphNode(node.dataset.id);showDetail(node.dataset.id)};
+  node.addEventListener('click',openNode);
+  node.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openNode();}});
+ });
+}
+// При выборе узла выделяем его и показываем короткое описание протокола.
+function selectGraphNode(id){let p=protocols.find(x=>x.id===id);if(!p)return;document.querySelectorAll('.graph-node').forEach(n=>n.classList.toggle('selected',n.dataset.id===id));document.getElementById('graphInfo').textContent=p.id+' — '+p.name+'. '+p.desc+' Связанные технологии: '+p.related+'.';}
+document.getElementById('graphSearch').addEventListener('input',drawGraph);document.getElementById('graphCat').addEventListener('change',drawGraph);drawGraph();
+
+
+// Условия лабораторных работ: цель, шаги, вопрос и правильный ответ.
+const labData={
+web:{title:'Открытие веб-сайта',goal:'Проследить, какие протоколы участвуют при открытии страницы в браузере.',steps:[['DNS','Браузер узнаёт IP-адрес сервера по доменному имени.'],['TCP','Для HTTP/1.1 или HTTP/2 устанавливается транспортное соединение.'],['TLS','Для HTTPS создаётся защищённый канал и проверяется сертификат сервера.'],['HTTP','Браузер отправляет запрос, сервер возвращает страницу и связанные ресурсы.']],question:'Какой протокол обычно преобразует имя сайта в IP-адрес?',options:['DNS','DHCP','SMTP'],answer:0,explain:'DNS сопоставляет доменные имена с IP-адресами.'},
+address:{title:'Получение IP-адреса',goal:'Разобрать автоматическую настройку сетевого устройства.',steps:[['Discover','Клиент ищет DHCP-сервер.'],['Offer','Сервер предлагает IP-адрес и параметры сети.'],['Request','Клиент запрашивает предложенные настройки.'],['ACK','Сервер подтверждает выдачу адреса.']],question:'Как называется протокол автоматической выдачи IP-настроек?',options:['HTTP','DHCP','FTP'],answer:1,explain:'DHCP автоматически предоставляет IP-адрес, маску, шлюз и DNS-сервер.'},
+dns:{title:'Поиск доменного имени',goal:'Понять, как компьютер получает адрес нужного сервера.',steps:[['Запрос','Пользователь вводит доменное имя в браузере.'],['Кэш','Система проверяет, не сохранён ли ответ ранее.'],['Резолвер','DNS-резолвер находит ответ в DNS-инфраструктуре.'],['Ответ','IP-адрес возвращается приложению.']],question:'Какой тип записи DNS обычно содержит IPv4-адрес?',options:['AAAA','MX','A'],answer:2,explain:'Запись A содержит IPv4-адрес, а AAAA — IPv6-адрес.'},
+secure:{title:'Защищённое соединение',goal:'Понять, зачем HTTPS использует TLS.',steps:[['Подключение','Клиент обращается к серверу по HTTPS.'],['Сертификат','Сервер предъявляет сертификат, который клиент проверяет.'],['Согласование','Стороны согласуют параметры защиты и ключевой материал.'],['Обмен данными','HTTP-данные передаются в защищённом канале TLS.']],question:'Какой протокол обеспечивает криптографическую защиту HTTPS?',options:['TLS','DHCP','ICMP'],answer:0,explain:'TLS обеспечивает шифрование, проверку подлинности и целостность данных.'},
+file:{title:'Передача файла',goal:'Разобрать безопасную передачу файла на удалённый сервер.',steps:[['Соединение','Клиент устанавливает соединение с сервером SSH.'],['Проверка сервера','Клиент проверяет ключ сервера.'],['Вход','Пользователь проходит аутентификацию.'],['Передача','Файл передаётся с помощью SFTP внутри SSH-соединения.']],question:'Какой протокол используется для безопасной передачи файлов поверх SSH?',options:['TFTP','SFTP','POP3'],answer:1,explain:'SFTP передаёт файлы через защищённый канал SSH.'}};
+// Выводит выбранную лабораторную работу и добавляет проверку ответа.
+function renderLab(){const d=labData[document.getElementById('labSelect').value];document.getElementById('labContent').innerHTML=`<h2>${d.title}</h2><p><b>Цель:</b> ${d.goal}</p><h3>Ход работы</h3>${d.steps.map((x,i)=>`<div class="scenario-step"><b>Шаг ${i+1}. ${x[0]}</b><div>${x[1]}</div></div>`).join('')}<div class="lab-question"><h3>Контрольный вопрос: ${d.question}</h3>${d.options.map((x,i)=>`<label><input type="radio" name="labAnswer" value="${i}"> ${x}</label>`).join('')}<button class="btn primary" id="checkLab" type="button">Проверить</button><div id="labFeedback" class="lab-feedback hidden" aria-live="polite"></div></div>`;document.getElementById('checkLab').addEventListener('click',()=>{let v=document.querySelector('input[name="labAnswer"]:checked'),f=document.getElementById('labFeedback');f.classList.remove('hidden');f.innerHTML=!v?'Выберите один вариант ответа.':Number(v.value)===d.answer?`<b class="result-good">Верно.</b> ${d.explain}`:`<b class="result-bad">Пока неверно.</b> ${d.explain}`})}
+document.getElementById('labSelect').addEventListener('change',renderLab);renderLab();
+// Список вопросов теста. Индекс в массиве вариантов — правильный ответ.
+const quizQuestions=[
+['Какую задачу решает DNS?',['Выдаёт IP-адрес устройству','Преобразует доменное имя в сетевой адрес','Шифрует файлы'],1,'DNS помогает найти IP-адрес по доменному имени.'],
+['На каком уровне OSI работает IP?',['Физическом','Сетевом','Прикладном'],1,'IP относится к сетевому уровню (уровень 3).'],
+['Какое свойство характерно для TCP?',['Гарантированная доставка и порядок данных','Отсутствие соединения','Только широковещательная передача'],0,'TCP обеспечивает надёжную упорядоченную передачу потока байтов.'],
+['Что отличает UDP?',['Всегда повторяет потерянные данные','Не устанавливает соединение перед отправкой','Используется только для веб-страниц'],1,'UDP не устанавливает соединение и не гарантирует доставку.'],
+['Какой протокол автоматически выдаёт IP-конфигурацию?',['DHCP','SMTP','SSH'],0,'DHCP выдаёт адрес и дополнительные сетевые параметры.'],
+['Что означает HTTPS?',['HTTP через защищённый TLS-канал','HTTP без заголовков','Передача файлов по UDP'],0,'HTTPS защищает HTTP-обмен с помощью TLS.'],
+['Какой протокол используется для отправки электронной почты?',['IMAP','SMTP','DNS'],1,'SMTP используется для отправки и пересылки почты.'],
+['Для чего нужен IMAP?',['Получение и управление почтой на сервере','Назначение IP-адреса','Маршрутизация пакетов'],0,'IMAP позволяет работать с почтовыми папками и сообщениями на сервере.'],
+['Какой протокол сопоставляет IPv4-адрес с MAC-адресом в локальной сети?',['ARP','TLS','BGP'],0,'ARP используется для определения канального адреса по IPv4-адресу.'],
+['Какую функцию выполняет маршрутизатор?',['Соединяет сети и пересылает IP-пакеты','Показывает веб-страницы','Создаёт электронные письма'],0,'Маршрутизатор принимает решения о пересылке пакетов между сетями.'],
+['Сколько уровней в модели OSI?',['4','5','7'],2,'Модель OSI включает семь уровней.'],
+['Какой уровень OSI отвечает за маршрутизацию?',['Сетевой','Канальный','Сеансовый'],0,'Сетевой уровень отвечает за логическую адресацию и маршрутизацию.'],
+['Какой стандарт связан с Ethernet?',['IEEE 802.3','IEEE 802.11','RFC 8446'],0,'IEEE 802.3 описывает технологии Ethernet.'],
+['Какой стандарт описывает беспроводные локальные сети Wi-Fi?',['IEEE 802.11','IEEE 802.3','RFC 793'],0,'Семейство IEEE 802.11 относится к беспроводным локальным сетям.'],
+['Какой протокол защищает удалённый командный доступ?',['SSH','FTP','POP3'],0,'SSH обеспечивает защищённый удалённый доступ и другие функции.'],
+['Что делает TLS?',['Шифрует и защищает сетевой обмен','Выдаёт IP-адреса','Определяет MAC-адрес'],0,'TLS обеспечивает конфиденциальность и целостность соединения.'],
+['Какой транспорт обычно использует DNS-запрос?',['UDP, иногда TCP','Только ICMP','Только Ethernet'],0,'Обычные DNS-запросы часто используют UDP; TCP также применяется, например, для крупных ответов и зонных передач.'],
+['Какой протокол сообщает об ошибках и диагностических событиях IP?',['ICMP','SMTP','SFTP'],0,'ICMP используется для сообщений об ошибках и диагностики, например ping.'],
+['Что такое порт TCP/UDP?',['Числовой идентификатор приложения или службы','Физический разъём компьютера','Тип кабеля'],0,'Порт помогает доставить данные нужному приложению на устройстве.'],
+['Для чего нужна инкапсуляция?',['Добавление служебной информации при передаче между уровнями','Удаление всех заголовков','Ускорение процессора'],0,'Каждый уровень добавляет собственную служебную информацию к передаваемым данным.']
+];
+// Формирует форму теста заново или при первом открытии страницы.
+function buildQuiz(){document.getElementById('quizForm').innerHTML=quizQuestions.map((q,i)=>`<div class="quiz-item"><h3>${i+1}. ${q[0]}</h3>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join('')}</div>`).join('');document.getElementById('quizResult').classList.add('hidden')}
+// Проверяет ответы, считает баллы и показывает пояснения к ошибкам.
+document.getElementById('checkQuiz').addEventListener('click',()=>{let score=0,answered=0,details=[];quizQuestions.forEach((q,i)=>{let a=document.querySelector(`input[name="q${i}"]:checked`);if(a){answered++;if(+a.value===q[2])score++;else details.push(`<li><b>${i+1}. ${q[0]}</b><br>${q[3]}</li>`)}else details.push(`<li><b>${i+1}. ${q[0]}</b><br>Ответ не выбран. ${q[3]}</li>`)});let pct=Math.round(score/quizQuestions.length*100),grade=pct>=90?'Отлично':pct>=75?'Хорошо':pct>=60?'Удовлетворительно':'Материал стоит повторить';let r=document.getElementById('quizResult');r.classList.remove('hidden');r.innerHTML=`<h2>Результат: ${score} из ${quizQuestions.length} (${pct}%)</h2><p><b>Итог:</b> ${grade}. Отвечено на ${answered} из 20 вопросов.</p>${details.length?`<h3>Разбор вопросов для повторения</h3><ol>${details.join('')}</ol>`:'<p class="result-good">Ошибок нет. Отличная работа!</p>'}`;r.scrollIntoView({behavior:'smooth',block:'nearest'})});
+document.getElementById('resetQuiz').addEventListener('click',buildQuiz);buildQuiz();
+  </script>
+ </body>
+</html>
+
